@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T19:10:45.961Z",
+  "publishedAt": "2026-12-03T19:18:24.819Z",
   "plans": [
     {
       "code": "trial",
@@ -97,7 +97,7 @@
     }
   ],
   "terms": {
-    "trialDays": 12,
+    "trialDays": 13,
     "annualFreeMonths": 0
   },
   "contact": {
