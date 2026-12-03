@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T22:42:40.650Z",
+  "publishedAt": "2026-12-03T22:52:46.440Z",
   "plans": [
     {
       "code": "trial",
@@ -22,7 +22,7 @@
       "descriptionFr": null,
       "descriptionAr": null,
       "highlighted": false,
-      "onSite": true,
+      "onSite": false,
       "position": 0,
       "features": []
     },
