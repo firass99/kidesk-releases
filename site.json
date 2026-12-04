@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T00:27:14.994Z",
+  "publishedAt": "2026-12-04T00:46:33.419Z",
   "plans": [
     {
       "code": "trial",
@@ -57,8 +57,7 @@
         "expenses",
         "payroll",
         "attendance",
-        "staff",
-        "network"
+        "staff"
       ],
       "nameFr": null,
       "nameAr": null,
@@ -73,7 +72,7 @@
       "code": "premium",
       "maxChildren": null,
       "maxDevices": 2,
-      "maxStaff": 5,
+      "maxStaff": 3,
       "monthlyPriceMillimes": null,
       "modules": [
         "money",
