@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-03T22:57:17.898Z",
+  "publishedAt": "2026-12-04T00:24:13.197Z",
   "plans": [
     {
       "code": "trial",
@@ -57,7 +57,8 @@
         "expenses",
         "payroll",
         "attendance",
-        "staff"
+        "staff",
+        "network"
       ],
       "nameFr": null,
       "nameAr": null,
