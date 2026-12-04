@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T01:40:04.200Z",
+  "publishedAt": "2026-12-04T01:43:30.234Z",
   "plans": [
     {
       "code": "trial",
@@ -31,7 +31,7 @@
       "maxChildren": 60,
       "maxDevices": 1,
       "maxStaff": 1,
-      "monthlyPriceMillimes": 28900,
+      "monthlyPriceMillimes": 29900,
       "modules": [
         "money",
         "expenses",
@@ -51,7 +51,7 @@
       "maxChildren": 200,
       "maxDevices": 1,
       "maxStaff": 2,
-      "monthlyPriceMillimes": 48900,
+      "monthlyPriceMillimes": 54900,
       "modules": [
         "money",
         "expenses",
