@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T01:43:52.861Z",
+  "publishedAt": "2026-12-04T01:58:50.771Z",
   "plans": [
     {
       "code": "trial",
@@ -103,7 +103,7 @@
     "address": null,
     "addressAr": null,
     "taxId": null,
-    "phone": "26111333",
+    "phone": null,
     "email": "firassebai01@gmail.com"
   }
 }
