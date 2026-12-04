@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-04T00:46:33.419Z",
+  "publishedAt": "2026-12-04T01:40:04.200Z",
   "plans": [
     {
       "code": "trial",
@@ -31,7 +31,7 @@
       "maxChildren": 60,
       "maxDevices": 1,
       "maxStaff": 1,
-      "monthlyPriceMillimes": 37900,
+      "monthlyPriceMillimes": 28900,
       "modules": [
         "money",
         "expenses",
@@ -51,7 +51,7 @@
       "maxChildren": 200,
       "maxDevices": 1,
       "maxStaff": 2,
-      "monthlyPriceMillimes": 75900,
+      "monthlyPriceMillimes": 48900,
       "modules": [
         "money",
         "expenses",
@@ -73,7 +73,7 @@
       "maxChildren": null,
       "maxDevices": 2,
       "maxStaff": 3,
-      "monthlyPriceMillimes": null,
+      "monthlyPriceMillimes": 78900,
       "modules": [
         "money",
         "expenses",
@@ -99,11 +99,11 @@
   },
   "contact": {
     "name": null,
-    "nameAr": null,
+    "nameAr": "Firas",
     "address": null,
     "addressAr": null,
     "taxId": null,
-    "phone": null,
-    "email": null
+    "phone": "26111333",
+    "email": "firassebai01@gmail.com"
   }
 }
