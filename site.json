@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-05T02:40:58.016Z",
+  "publishedAt": "2026-12-14T07:37:48.688Z",
   "plans": [
     {
       "code": "trial",
@@ -28,14 +28,15 @@
     },
     {
       "code": "essential",
-      "maxChildren": 60,
+      "maxChildren": 100,
       "maxDevices": 1,
       "maxStaff": 1,
-      "monthlyPriceMillimes": 29900,
+      "monthlyPriceMillimes": 34900,
       "modules": [
         "money",
         "expenses",
-        "payroll"
+        "payroll",
+        "attendance"
       ],
       "nameFr": null,
       "nameAr": null,
@@ -48,15 +49,16 @@
     },
     {
       "code": "pro",
-      "maxChildren": 200,
+      "maxChildren": 250,
       "maxDevices": 1,
-      "maxStaff": 2,
-      "monthlyPriceMillimes": 54900,
+      "maxStaff": 1,
+      "monthlyPriceMillimes": 64900,
       "modules": [
         "money",
         "expenses",
         "payroll",
         "attendance",
+        "events",
         "staff"
       ],
       "nameFr": null,
