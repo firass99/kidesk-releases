@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T08:10:41.466Z",
+  "publishedAt": "2026-12-14T08:41:20.586Z",
   "plans": [
     {
       "code": "trial",
@@ -110,8 +110,8 @@
   },
   "promo": {
     "enabled": true,
-    "textFr": "test",
-    "textAr": "خيار",
+    "textFr": "2 mois offerts",
+    "textAr": "شهرين بلاش",
     "endsAt": "2026-12-31T22:59:00.000Z"
   }
 }
