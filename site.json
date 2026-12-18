@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-14T08:44:32.338Z",
+  "publishedAt": "2026-12-18T00:10:40.675Z",
   "plans": [
     {
       "code": "trial",
@@ -8,6 +8,7 @@
       "maxDevices": 5,
       "maxStaff": 5,
       "monthlyPriceMillimes": 0,
+      "billing": "subscription",
       "modules": [
         "money",
         "expenses",
@@ -28,10 +29,11 @@
     },
     {
       "code": "essential",
-      "maxChildren": 100,
+      "maxChildren": 60,
       "maxDevices": 1,
       "maxStaff": 1,
       "monthlyPriceMillimes": 34900,
+      "billing": "subscription",
       "modules": [
         "money",
         "expenses",
@@ -53,6 +55,7 @@
       "maxDevices": 1,
       "maxStaff": 1,
       "monthlyPriceMillimes": 64900,
+      "billing": "subscription",
       "modules": [
         "money",
         "expenses",
@@ -76,6 +79,7 @@
       "maxDevices": 2,
       "maxStaff": 3,
       "monthlyPriceMillimes": 79900,
+      "billing": "lifetime",
       "modules": [
         "money",
         "expenses",
