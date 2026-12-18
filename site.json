@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T00:48:56.484Z",
+  "publishedAt": "2026-12-18T03:48:25.832Z",
   "plans": [
     {
       "code": "trial",
@@ -117,7 +117,7 @@
     "address": null,
     "addressAr": null,
     "taxId": null,
-    "phone": null,
+    "phone": "26171636",
     "email": "kidesk.contact@gmail.com"
   },
   "promo": {
