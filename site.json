@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T00:21:59.715Z",
+  "publishedAt": "2026-12-18T00:26:18.278Z",
   "plans": [
     {
       "code": "trial",
@@ -96,7 +96,13 @@
       "highlighted": false,
       "onSite": true,
       "position": 3,
-      "features": []
+      "features": [
+        {
+          "id": "3782113c-b750-4406-9740-fca45f302d24",
+          "fr": "zb",
+          "ar": "zb"
+        }
+      ]
     }
   ],
   "terms": {
