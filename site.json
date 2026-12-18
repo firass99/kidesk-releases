@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "publishedAt": "2026-12-18T00:10:40.675Z",
+  "publishedAt": "2026-12-18T00:21:59.715Z",
   "plans": [
     {
       "code": "trial",
@@ -78,7 +78,7 @@
       "maxChildren": null,
       "maxDevices": 2,
       "maxStaff": 3,
-      "monthlyPriceMillimes": 79900,
+      "monthlyPriceMillimes": 2999000,
       "billing": "lifetime",
       "modules": [
         "money",
